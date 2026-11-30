@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository": "rkdtks1446-ui/GitHub-Actions-Workflow",
-  "generated_at": "2026-11-30T11:45:44.302098Z",
+  "generated_at": "2026-11-30T13:49:15.322873Z",
   "window_days": 90,
   "coverage": "no-production-deployments",
   "coverage_message": "No production deployment records yet. Configure a production environment on the deploy workflow.",
