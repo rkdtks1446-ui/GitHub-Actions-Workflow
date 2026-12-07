@@ -1,7 +1,7 @@
-# DORA 주간 보고서 (2026-11-23 ~ 2026-11-29)
+# DORA 주간 보고서 (2026-11-30 ~ 2026-12-06)
 
 - 저장소: `rkdtks1446-ui/GitHub-Actions-Workflow`
-- 생성 시각(UTC): `2026-11-30T13:49:15.322873Z`
+- 생성 시각(UTC): `2026-12-07T13:36:48.824885Z`
 - 데이터 상태: No production deployment records yet. Configure a production environment on the deploy workflow.
 
 ## 직전 주 지표
